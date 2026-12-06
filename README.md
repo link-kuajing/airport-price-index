@@ -4,7 +4,7 @@
 
 本仓库整理主流机场的**在售套餐价格**（月付起步价 / 起步档流量 / 直达入口），按预算分层，方便快速对号入座。价格来自各家官网在售套餐的整理对比，**以官网当期为准**，每周更新；数据整理非实测，仅供参考，不构成购买建议。
 
-## 📊 价格总榜（2026-11-29 更新）
+## 📊 价格总榜（2026-12-06 更新）
 
 
 <!-- AUTO-GENERATED:PRICE -->
@@ -14,16 +14,16 @@
 | [自由猫](https://haiwanlink.com/10?site=6hao) | ¥8 | 30GB |
 | [瑶瑶领先](https://haiwanlink.com/18?site=6hao) | ¥9.9 | 384GB |
 | [仙路湾](https://haiwanlink.com/34?site=6hao) | ¥9.9 | 50G |
-| [山水云](https://haiwanlink.com/36?site=6hao) | ¥12 | 100G |
 | [大象网络](https://haiwanlink.com/33?site=6hao) | ¥12 | 30G |
+| [山水云](https://haiwanlink.com/36?site=6hao) | ¥12 | 100G |
 | [秒秒云](https://haiwanlink.com/37?site=6hao) | ¥14 | 128G |
+| [prprCloud](https://haiwanlink.com/68?site=6hao) | ¥15 | 120GB |
 | [Now加速](https://haiwanlink.com/31?site=6hao) | ¥15 | 50G |
 | [极速Cloud](https://haiwanlink.com/38?site=6hao) | ¥15 | 100G |
-| [prprCloud](https://haiwanlink.com/68?site=6hao) | ¥15 | 120GB |
 | [SS-ID](https://haiwanlink.com/19?site=6hao) | ¥20 | 100G |
-| [闪狐云](https://haiwanlink.com/15?site=6hao) | ¥20 | 120GB |
-| [红杏云](https://haiwanlink.com/20?site=6hao) | ¥20 | 200G |
 | [酷酷云](https://haiwanlink.com/17?site=6hao) | ¥20 | 100GB |
+| [红杏云](https://haiwanlink.com/20?site=6hao) | ¥20 | 200G |
+| [闪狐云](https://haiwanlink.com/15?site=6hao) | ¥20 | 120GB |
 | [百变小樱](https://haiwanlink.com/53?site=6hao) | ¥25 | 200GB |
 | [扬帆云](https://haiwanlink.com/59?site=6hao) | ¥29.99 | 200GB |
 | [CyberGuard](https://haiwanlink.com/12?site=6hao) | ¥32 | 350G |
@@ -34,7 +34,7 @@
 | [BoostNet](https://haiwanlink.com/21?site=6hao) | ¥200/年 | 240GB |
 | [wgetcloud](https://haiwanlink.com/55?site=6hao) | ¥297/季 | 230 GB /月 |
 
-> ⚠️ 服务状态备注：万达云、极速云、Seele Cloud、SKYLUMO 当前服务状态异常，暂停列入榜单，恢复后自动回归。
+> ⚠️ 服务状态备注：SKYLUMO、万达云、Seele Cloud、极速云 当前服务状态异常，暂停列入榜单，恢复后自动回归。
 
 ### 💰 10 元内
 
@@ -49,21 +49,21 @@
 
 | 机场 | 起步价 | 起步档流量 |
 |---|---|---|
-| [山水云](https://haiwanlink.com/36?site=6hao) | ¥12 | 100G |
 | [大象网络](https://haiwanlink.com/33?site=6hao) | ¥12 | 30G |
+| [山水云](https://haiwanlink.com/36?site=6hao) | ¥12 | 100G |
 | [秒秒云](https://haiwanlink.com/37?site=6hao) | ¥14 | 128G |
+| [prprCloud](https://haiwanlink.com/68?site=6hao) | ¥15 | 120GB |
 | [Now加速](https://haiwanlink.com/31?site=6hao) | ¥15 | 50G |
 | [极速Cloud](https://haiwanlink.com/38?site=6hao) | ¥15 | 100G |
-| [prprCloud](https://haiwanlink.com/68?site=6hao) | ¥15 | 120GB |
 
 ### 💰 20-50 元
 
 | 机场 | 起步价 | 起步档流量 |
 |---|---|---|
 | [SS-ID](https://haiwanlink.com/19?site=6hao) | ¥20 | 100G |
-| [闪狐云](https://haiwanlink.com/15?site=6hao) | ¥20 | 120GB |
-| [红杏云](https://haiwanlink.com/20?site=6hao) | ¥20 | 200G |
 | [酷酷云](https://haiwanlink.com/17?site=6hao) | ¥20 | 100GB |
+| [红杏云](https://haiwanlink.com/20?site=6hao) | ¥20 | 200G |
+| [闪狐云](https://haiwanlink.com/15?site=6hao) | ¥20 | 120GB |
 | [百变小樱](https://haiwanlink.com/53?site=6hao) | ¥25 | 200GB |
 | [扬帆云](https://haiwanlink.com/59?site=6hao) | ¥29.99 | 200GB |
 | [CyberGuard](https://haiwanlink.com/12?site=6hao) | ¥32 | 350G |
