@@ -4,7 +4,7 @@
 
 本仓库整理主流机场的**在售套餐价格**（月付起步价 / 起步档流量 / 直达入口），按预算分层，方便快速对号入座。价格来自各家官网在售套餐的整理对比，**以官网当期为准**，每周更新；数据整理非实测，仅供参考，不构成购买建议。
 
-## 📊 价格总榜（2026-12-06 更新）
+## 📊 价格总榜（2026-12-13 更新）
 
 
 <!-- AUTO-GENERATED:PRICE -->
@@ -18,18 +18,19 @@
 | [大象网络](https://haiwanlink.com/33?site=6hao) | ¥12 | 30G |
 | [秒秒云](https://haiwanlink.com/37?site=6hao) | ¥14 | 128G |
 | [prprCloud](https://haiwanlink.com/68?site=6hao) | ¥15 | 120GB |
-| [Now加速](https://haiwanlink.com/31?site=6hao) | ¥15 | 50G |
 | [极速Cloud](https://haiwanlink.com/38?site=6hao) | ¥15 | 100G |
+| [Now加速](https://haiwanlink.com/31?site=6hao) | ¥15 | 50G |
 | [SS-ID](https://haiwanlink.com/19?site=6hao) | ¥20 | 100G |
 | [红杏云](https://haiwanlink.com/20?site=6hao) | ¥20 | 200G |
-| [闪狐云](https://haiwanlink.com/15?site=6hao) | ¥20 | 120GB |
 | [酷酷云](https://haiwanlink.com/17?site=6hao) | ¥20 | 100GB |
+| [闪狐云](https://haiwanlink.com/15?site=6hao) | ¥20 | 120GB |
 | [百变小樱](https://haiwanlink.com/53?site=6hao) | ¥25 | 200GB |
 | [扬帆云](https://haiwanlink.com/59?site=6hao) | ¥29.99 | 200GB |
 | [CyberGuard](https://haiwanlink.com/12?site=6hao) | ¥32 | 350G |
 | [悠兔](https://haiwanlink.com/13?site=6hao) | ¥39 | 150GB |
 | [Nexitally](https://haiwanlink.com/58?site=6hao) | ¥74.55 | 200G/每月 |
 | [一枝红杏](https://haiwanlink.com/16?site=6hao) | ¥99/年 | 1200G |
+| [云小狐](https://haiwanlink.com/70?site=6hao) | ¥99/年 | 每月 100 GB 流量 |
 | [TAG](https://haiwanlink.com/54?site=6hao) | ¥114 | 500 GB /月 |
 | [BoostNet](https://haiwanlink.com/21?site=6hao) | ¥200/年 | 240GB |
 | [wgetcloud](https://haiwanlink.com/55?site=6hao) | ¥297/季 | 230 GB /月 |
@@ -53,8 +54,8 @@
 | [大象网络](https://haiwanlink.com/33?site=6hao) | ¥12 | 30G |
 | [秒秒云](https://haiwanlink.com/37?site=6hao) | ¥14 | 128G |
 | [prprCloud](https://haiwanlink.com/68?site=6hao) | ¥15 | 120GB |
-| [Now加速](https://haiwanlink.com/31?site=6hao) | ¥15 | 50G |
 | [极速Cloud](https://haiwanlink.com/38?site=6hao) | ¥15 | 100G |
+| [Now加速](https://haiwanlink.com/31?site=6hao) | ¥15 | 50G |
 
 ### 💰 20-50 元
 
@@ -62,8 +63,8 @@
 |---|---|---|
 | [SS-ID](https://haiwanlink.com/19?site=6hao) | ¥20 | 100G |
 | [红杏云](https://haiwanlink.com/20?site=6hao) | ¥20 | 200G |
-| [闪狐云](https://haiwanlink.com/15?site=6hao) | ¥20 | 120GB |
 | [酷酷云](https://haiwanlink.com/17?site=6hao) | ¥20 | 100GB |
+| [闪狐云](https://haiwanlink.com/15?site=6hao) | ¥20 | 120GB |
 | [百变小樱](https://haiwanlink.com/53?site=6hao) | ¥25 | 200GB |
 | [扬帆云](https://haiwanlink.com/59?site=6hao) | ¥29.99 | 200GB |
 | [CyberGuard](https://haiwanlink.com/12?site=6hao) | ¥32 | 350G |
@@ -75,6 +76,7 @@
 |---|---|---|
 | [Nexitally](https://haiwanlink.com/58?site=6hao) | ¥74.55 | 200G/每月 |
 | [一枝红杏](https://haiwanlink.com/16?site=6hao) | ¥99/年 | 1200G |
+| [云小狐](https://haiwanlink.com/70?site=6hao) | ¥99/年 | 每月 100 GB 流量 |
 | [TAG](https://haiwanlink.com/54?site=6hao) | ¥114 | 500 GB /月 |
 | [BoostNet](https://haiwanlink.com/21?site=6hao) | ¥200/年 | 240GB |
 | [wgetcloud](https://haiwanlink.com/55?site=6hao) | ¥297/季 | 230 GB /月 |
@@ -91,6 +93,7 @@
 
 ## 📰 周报存档
 
+- [2026-W50 周报摘要](./weekly/2026-W50.md)
 - [2026-W46 周报摘要](./weekly/2026-W46.md)
 - [2026-W45 周报摘要](./weekly/2026-W45.md)
 - [2026-W44 周报摘要](./weekly/2026-W44.md)
