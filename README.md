@@ -21,8 +21,8 @@
 | [极速Cloud](https://haiwanlink.com/38?site=6hao) | ¥15 | 100G |
 | [Now加速](https://haiwanlink.com/31?site=6hao) | ¥15 | 50G |
 | [SS-ID](https://haiwanlink.com/19?site=6hao) | ¥20 | 100G |
-| [红杏云](https://haiwanlink.com/20?site=6hao) | ¥20 | 200G |
 | [酷酷云](https://haiwanlink.com/17?site=6hao) | ¥20 | 100GB |
+| [红杏云](https://haiwanlink.com/20?site=6hao) | ¥20 | 200G |
 | [闪狐云](https://haiwanlink.com/15?site=6hao) | ¥20 | 120GB |
 | [百变小樱](https://haiwanlink.com/53?site=6hao) | ¥25 | 200GB |
 | [扬帆云](https://haiwanlink.com/59?site=6hao) | ¥29.99 | 200GB |
@@ -62,8 +62,8 @@
 | 机场 | 起步价 | 起步档流量 |
 |---|---|---|
 | [SS-ID](https://haiwanlink.com/19?site=6hao) | ¥20 | 100G |
-| [红杏云](https://haiwanlink.com/20?site=6hao) | ¥20 | 200G |
 | [酷酷云](https://haiwanlink.com/17?site=6hao) | ¥20 | 100GB |
+| [红杏云](https://haiwanlink.com/20?site=6hao) | ¥20 | 200G |
 | [闪狐云](https://haiwanlink.com/15?site=6hao) | ¥20 | 120GB |
 | [百变小樱](https://haiwanlink.com/53?site=6hao) | ¥25 | 200GB |
 | [扬帆云](https://haiwanlink.com/59?site=6hao) | ¥29.99 | 200GB |
